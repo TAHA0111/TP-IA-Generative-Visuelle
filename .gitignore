@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+donnees/
+modeles/*
+!modeles/gan_dense.pt
+!modeles/gan_conv.pt
+!modeles/dcgan.pt
+!modeles/lenet5.pt
+!modeles/ddpm_unet.pt
+!modeles/latent_vae.pt
+!modeles/latent_unet.pt
+!modeles/stylegan.pt

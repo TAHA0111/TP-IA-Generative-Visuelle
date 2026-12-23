@@ -1,0 +1,9 @@
+torch
+numpy
+matplotlib
+scipy
+scikit-learn
+threadpoolctl
+pillow
+nbformat
+jupyter
